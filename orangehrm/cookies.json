@@ -1,0 +1,11 @@
+[
+  {
+    "domain": "opensource-demo.orangehrmlive.com",
+    "httpOnly": true,
+    "name": "orangehrm",
+    "path": "/web",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "erglh1uebgttm2vb8gfamo8atf"
+  }
+]
